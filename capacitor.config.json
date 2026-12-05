@@ -1,0 +1,6 @@
+{
+  "appId": "com.lysai.app",
+  "appName": "Lys Ai",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
